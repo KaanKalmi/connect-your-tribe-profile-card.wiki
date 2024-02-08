@@ -14,3 +14,6 @@ Voor JS minify:
 Na JS minify:
 
 <img src="https://github.com/KaanKalmi/connect-your-tribe-profile-card/assets/144000125/6758eaa7-8859-40d6-b3f6-14039bc3cbb8" width=450px>
+
+### Wat ik deed op dag 4:
+Heel veel, maar dan ook heel veel fixes, issue verwerkingen van Anna gedaan en proberen de site zsm te laten inladen, abnormaal veel kleine commits hierbij gebruikt omdat ik elk kleine vooruitgang erin wou hebben al kreeg ik soms verschillende uitkomsten.
