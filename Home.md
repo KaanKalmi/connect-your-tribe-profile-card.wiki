@@ -13,4 +13,4 @@ Deze opdracht is done als:
  - [x] Je hebt je visitekaartje gemaakt met Node
  - [x] Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl
  - [x] Je kaartje is gepubliceerd via cyclic.sh
- - [ ] Het eindresultaat en iteratieve werkwijze is gedocumenteerd in de Wiki
+ - [x] Het eindresultaat en iteratieve werkwijze is gedocumenteerd in de Wiki
