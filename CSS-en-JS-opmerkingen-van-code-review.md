@@ -34,4 +34,3 @@ main p {
 ```
 
 Ik vond dit interessant, omdat het veel simpeler te schrijven is dan hoe ik eht zelf codeer. Ik denk dat ik het voortaan ook zo ga proberen te coderen!
-
