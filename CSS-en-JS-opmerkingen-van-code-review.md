@@ -1,4 +1,4 @@
-CSS dat ik interessant vond:
+## CSS dat ik interessant vond:
 
 ### Misah:
 ```css
@@ -34,3 +34,6 @@ main p {
 ```
 
 Ik vond dit interessant, omdat het veel simpeler te schrijven is dan hoe ik eht zelf codeer. Ik denk dat ik het voortaan ook zo ga proberen te coderen!
+
+### Lisa:
+Bij Lisa heb ik gemerkt dat ze echt netjes werkte in haar CSS en veel gebruik maakte van `nth-of-type` , nesting , custom porperties etc. Ze had ook een hele interessante layout gemaakt met flex. Dit was iets waar ik niet over had nagedacht om ook is te proberen, want met `display:flex;` zat ik voor de langste tijd echt zwart wit over na te denken (ook met grid hoor)
